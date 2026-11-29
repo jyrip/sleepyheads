@@ -1,0 +1,717 @@
+Timestamp,What is your age ?,What is your gender ?,Do you have hair fall problem ?,Is there anyone in your family having a hair fall problem or a baldness issue?,Did you face any type of chronic illness in the past?,Do you stay up late at night?,Do you have any type of sleep disturbance?,Do you think that in your area water is a reason behind hair fall problems?,"Do you use chemicals, hair gel, or color in your hair?",Do you have anemia?,Do you have too much stress,What is your food habit
+5/22/2023 10:35:54,22,Male,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Both
+5/23/2023 10:34:34,18,Male,No,No,No,No,No,Yes,Yes,No,No,Both
+5/23/2023 10:35:38,25,Male,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Both
+5/23/2023 10:37:05,17,Male,No,No,No,Yes,No,Yes,No,Yes,Yes,Both
+5/24/2023 10:23:09,28,Male,No,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Nutritious
+5/24/2023 10:28:07,23,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Both
+5/24/2023 10:28:17,23,Male,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Both
+5/24/2023 10:28:22,22,Male,No,Yes,Yes,No,No,No,No,Yes,Yes,Both
+5/24/2023 10:28:28,23,Male,No,Yes,Yes,No,No,No,Yea,Yes,Yes,Both
+5/24/2023 10:29:22,23,Female,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Nutritious
+5/24/2023 10:30:13,24,Male,No,Yes,No,Yes,No,No,No,No,Yes,Dependent on fast food
+5/24/2023 10:30:14,22,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+5/24/2023 10:32:15,20,Male,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Both
+5/24/2023 10:34:59,23,Male,Yes,No,No,Yes,Yes,No,Yes,Yes,Yes,Both
+5/24/2023 11:19:24,22,Male,No,Yes,No,No,No,Yes,No,No,Yes,Both
+5/24/2023 22:33:54,17,Male,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Both
+5/24/2023 22:37:31,17,Male,No,Yes,No,No,No,No,Yes,Yes,Yes,Nutritious
+5/24/2023 22:38:25,23,Male,Yes,Yes,Yes,No,No,Yes,No,Yes,Yes,Both
+5/24/2023 22:52:12,16,Male,No,Yes,No,Yes,No,Yes,No,Yes,Yes,Both
+5/24/2023 22:59:39,21,Male,Yes,No,No,Yes,No,Yes,No,No,Yes,Both
+5/24/2023 23:10:55,17,Female,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+5/24/2023 23:31:25,17,Male,Yes,Yes,No,No,Yes,No,No,Yes,No,Both
+5/24/2023 23:48:04,22,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+5/25/2023 0:25:01,30,Male,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Nutritious
+5/25/2023 0:27:22,30,Male,No,Yes,No,Yes,No,No,No,No,Yes,Both
+5/25/2023 9:20:57,23,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Both
+5/27/2023 22:53:27,19,Male,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Both
+5/27/2023 22:55:30,19,Male,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Both
+5/31/2023 10:49:14,20,Male,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Both
+5/31/2023 10:49:25,22,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+5/31/2023 10:49:48,21,Male,No,Yes,No,No,No,No,No,No,Yes,Both
+5/31/2023 10:50:00,23,Male,No,Yes,Yes,Yes,No,No,No,Yes,No,Dependent on fast food
+5/31/2023 10:50:01,23,Male,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+5/31/2023 10:51:07,24,Male,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Both
+5/31/2023 10:51:35,21,Male,Yes,No,No,No,No,Yes,No,No,Yes,Nutritious
+5/31/2023 10:52:02,23,Male,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Both
+5/31/2023 10:52:45,23,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+5/31/2023 10:52:47,22,Male,No,No,Yes,No,No,Yes,No,No,Yes,Both
+5/31/2023 10:52:55,24,Male,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Nutritious
+5/31/2023 10:53:14,23,Male,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Both
+5/31/2023 10:53:27,21,Male,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Both
+5/31/2023 10:53:39,21,Male,No,No,Yes,No,Yes,No,Yes,Yes,Yes,Both
+5/31/2023 10:53:41,24,Male,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Both
+5/31/2023 10:55:31,25,Male,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Both
+5/31/2023 10:56:33,22,Male,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Both
+5/31/2023 10:57:23,22,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+5/31/2023 11:04:31,21,Female,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Both
+5/31/2023 11:05:43,22,Male,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Both
+5/31/2023 14:13:59,23,Male,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+5/31/2023 14:17:01,22,Male,Yes,Yes,Yes,Yes,No,Yes,No,No,Yes,Both
+5/31/2023 14:18:58,23,Male,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Both
+5/31/2023 14:19:13,22,Male,No,No,Yes,Yes,Yes,No,No,Yes,Yes,Both
+5/31/2023 14:19:57,23,Male,No,Yes,No,Yes,No,No,No,No,Yes,Both
+5/31/2023 14:20:08,23,Male,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Both
+5/31/2023 14:20:09,23,Male,No,Yes,No,Yes,No,Yes,No,Yes,Yes,Both
+5/31/2023 14:21:31,22,Male,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+5/31/2023 14:21:48,23,Female,Yes,No,No,Yes,Yes,No,No,Yes,Yes,Both
+5/31/2023 14:23:21,22,Male,No,Yes,Yes,Yes,No,No,No,No,No,Nutritious
+5/31/2023 14:59:36,24,Male,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+5/31/2023 15:24:11,22,Female,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Both
+5/31/2023 15:49:19,24,Male,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+5/31/2023 17:10:37,22,Male,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Both
+5/31/2023 18:04:18,22,Male,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Dependent on fast food
+5/31/2023 21:26:05,23,Female,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+6/4/2023 16:53:10,22,Male,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Dependent on fast food
+6/4/2023 16:53:43,22,Male,No,Yes,No,Yes,No,No,No,No,Yes,Both
+6/4/2023 16:53:57,22,Male,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,Both
+6/4/2023 16:53:58,21,Male,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Both
+6/4/2023 16:54:02,22,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+6/4/2023 16:54:07,23,Male,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Both
+6/4/2023 16:54:15,21,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Both
+6/4/2023 16:54:18,21,Male,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+6/4/2023 16:54:19,21,Male,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Both
+6/4/2023 16:54:35,22,Male,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+6/4/2023 16:54:37,23,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Both
+6/4/2023 16:54:40,22,Male,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Both
+6/4/2023 16:55:15,21,Female,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+6/4/2023 16:56:02,21,Male,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Dependent on fast food
+6/4/2023 16:56:27,22,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+6/4/2023 16:56:34,22,Male,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Both
+6/4/2023 16:57:11,21,Male,No,Yes,Yes,Yes,No,No,No,No,Yes,Nutritious
+6/4/2023 16:57:26,23,Male,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Nutritious
+6/4/2023 16:57:29,22,Male,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Both
+6/4/2023 16:57:30,21,Male,No,Yes,No,No,Yes,No,No,Yes,Yes,Both
+6/4/2023 16:57:31,21,Male,No,No,Yes,Yes,No,Yes,No,No,Yes,Both
+6/4/2023 16:58:47,22,Male,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Both
+6/4/2023 16:59:48,23,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+6/4/2023 16:59:56,22,Male,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Both
+6/5/2023 22:56:18,21,Male,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+6/6/2023 9:29:49,22,Male,No,Yes,Yes,No,No,Yes,No,Yes,Yes,Both
+6/6/2023 16:16:44,24,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+6/22/2023 12:00:46,20,Male,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Both
+6/22/2023 12:02:30,19,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Dependent on fast food
+6/22/2023 12:03:37,23,Male,Yes,No,No,Yes,Yes,No,No,No,Yes,Both
+6/22/2023 12:04:30,18,Male,No,No,Yes,Yes,Yes,No,Yes,No,Yes,Both
+6/22/2023 12:06:00,18,Male,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Both
+6/22/2023 12:06:52,19,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Dependent on fast food
+6/22/2023 12:07:48,21,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+6/22/2023 12:08:48,18,Male,No,No,No,No,No,Yes,Yes,No,Yes,Nutritious
+6/22/2023 12:11:02,25,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+6/22/2023 12:12:25,27,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Dependent on fast food
+6/22/2023 12:13:09,29,Male,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Dependent on fast food
+6/22/2023 12:14:05,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Nutritious
+6/22/2023 12:14:51,32,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+6/22/2023 12:16:06,35,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+6/22/2023 12:16:24,35,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/1/2023 20:26:17,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+8/1/2023 20:26:54,28,Male,Yes,Yes,No,Yes,No,Yes,No,Yes,Yes,Dependent on fast food
+8/1/2023 20:27:31,26,Male,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Both
+8/1/2023 20:28:21,20,Male,Yes,Yes,Yes,No,Yes,Yes,No,No,Yes,Both
+8/1/2023 20:29:53,30,Male,Yes,Yes,Yes,Yes,No,No,No,Yes,Yes,Both
+8/1/2023 20:30:37,30,Male,No,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+8/1/2023 20:31:29,29,Male,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+8/1/2023 20:32:31,29,Male,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Both
+8/1/2023 20:33:05,26,Male,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Dependent on fast food
+8/1/2023 20:34:07,21,Male,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Dependent on fast food
+8/1/2023 20:35:05,20,Male,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Both
+8/1/2023 20:37:04,30,Male,Yes,Yes,No,No,No,No,No,No,Yes,Both
+8/1/2023 20:37:57,30,Male,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,Nutritious
+8/1/2023 20:38:50,28,Male,Yes,Yes,No,No,No,No,No,Yes,Yes,Dependent on fast food
+8/1/2023 20:39:41,29,Male,No,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+8/1/2023 20:40:27,30,Male,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Both
+8/1/2023 20:42:20,25,Male,No,Yes,No,Yes,Yes,No,No,No,Yes,Both
+8/1/2023 20:43:08,30,Male,Yes,Yes,Yes,No,No,No,No,Yes,Yes,Nutritious
+8/1/2023 20:43:52,27,Male,No,Yes,Yes,No,No,Yes,Yes,No,Yes,Both
+8/1/2023 20:44:42,22,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/1/2023 20:45:28,27,Male,No,No,No,Yes,Yes,Yes,No,No,Yes,Dependent on fast food
+8/1/2023 20:46:08,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/1/2023 20:46:47,29,Male,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Both
+8/1/2023 20:47:36,28,Male,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Both
+8/1/2023 20:48:33,24,Male,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+8/1/2023 20:49:15,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/4/2023 13:20:23,26,Male,Yes,Yes,No,Yes,No,No,No,Yes,Yes,Both
+8/4/2023 13:24:23,30,Male,Yes,Yes,No,Yes,Yes,No,No,No,Yes,Nutritious
+8/4/2023 13:25:11,29,Male,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/4/2023 13:25:55,25,Male,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Both
+8/4/2023 13:27:05,28,Male,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Dependent on fast food
+8/4/2023 13:27:55,24,Male,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Nutritious
+8/4/2023 13:29:02,20,Male,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+8/4/2023 13:30:17,27,Male,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+8/4/2023 13:32:33,28,Male,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Both
+8/4/2023 13:33:15,24,Male,No,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Dependent on fast food
+8/4/2023 13:33:56,25,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+8/4/2023 13:34:36,27,Male,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Both
+8/4/2023 13:35:18,30,Male,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Both
+8/4/2023 13:35:54,24,Male,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/4/2023 13:36:28,30,Male,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Both
+8/4/2023 13:37:23,28,Male,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Nutritious
+8/4/2023 13:38:05,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/4/2023 13:38:38,28,Male,No,Yes,No,Yes,No,Yes,No,Yes,Yes,Dependent on fast food
+8/4/2023 13:39:26,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/4/2023 13:40:32,24,Male,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Dependent on fast food
+8/4/2023 13:41:01,26,Male,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Dependent on fast food
+8/4/2023 13:41:39,27,Male,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Nutritious
+8/4/2023 13:42:09,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/4/2023 13:43:00,23,Male,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Nutritious
+8/4/2023 13:52:13,25,Male,No,Yes,No,Yes,Yes,No,No,No,Yes,Dependent on fast food
+8/4/2023 13:53:05,30,Male,No,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Both
+8/4/2023 13:53:53,20,Male,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Dependent on fast food
+8/4/2023 13:54:17,21,Male,Yes,Yes,No,No,Yes,No,Yes,No,Yes,Dependent on fast food
+8/4/2023 13:55:07,21,Male,No,No,Yes,Yes,No,Yes,No,No,Yes,Dependent on fast food
+8/4/2023 13:56:16,29,Male,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Nutritious
+8/4/2023 13:56:48,27,Male,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Nutritious
+8/4/2023 14:27:25,25,Male,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Both
+8/4/2023 14:27:52,23,Male,No,Yes,Yes,No,Yes,No,Yes,No,Yes,Both
+8/4/2023 14:28:27,24,Male,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,Nutritious
+8/4/2023 14:29:23,25,Male,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Both
+8/4/2023 14:30:05,24,Male,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Dependent on fast food
+8/4/2023 14:30:34,27,Male,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Dependent on fast food
+8/4/2023 14:31:17,27,Male,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Both
+8/4/2023 14:34:54,27,Male,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Nutritious
+8/4/2023 14:37:05,25,Male,No,Yes,Yes,No,No,Yes,No,Yes,Yes,Both
+8/4/2023 14:37:54,24,Male,Yes,Yes,No,Yes,No,Yes,No,No,Yes,Dependent on fast food
+8/4/2023 14:40:38,25,Male,No,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Both
+8/4/2023 14:41:16,27,Male,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Yes,Both
+8/4/2023 14:42:33,28,Male,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Nutritious
+8/4/2023 14:43:25,29,Male,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Nutritious
+8/4/2023 14:44:16,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Dependent on fast food
+8/4/2023 14:44:51,22,Male,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Dependent on fast food
+8/6/2023 13:37:46,25,Male,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Both
+8/6/2023 13:38:45,28,Male,Yes,Yes,Yes,No,No,Yes,Yes,No,No,Dependent on fast food
+8/6/2023 13:40:25,28,Male,Yes,Yes,No,No,No,No,No,No,Yes,Nutritious
+8/6/2023 13:41:48,29,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Dependent on fast food
+8/19/2023 15:49:21,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 15:50:00,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/19/2023 15:50:45,20,Male,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+8/19/2023 15:51:14,22,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/19/2023 15:51:52,18,Male,No,No,No,No,No,No,No,No,No,Nutritious
+8/19/2023 15:52:34,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/19/2023 15:53:05,19,Male,No,No,No,No,No,No,Yes,No,No,Both
+8/19/2023 15:53:34,21,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 15:55:02,15,Male,No,No,No,No,No,No,Yes,No,No,Nutritious
+8/19/2023 15:55:40,16,Male,No,No,No,No,No,No,Yes,No,No,Nutritious
+8/19/2023 15:56:09,18,Male,No,No,No,Yes,No,No,Yes,No,No,Both
+8/19/2023 15:56:47,15,Male,No,No,No,No,No,No,Yes,No,No,Nutritious
+8/19/2023 15:57:19,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 15:57:55,29,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 15:58:23,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/19/2023 15:58:53,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 15:59:30,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/19/2023 16:00:27,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/19/2023 16:00:57,24,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:01:25,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:02:38,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/19/2023 16:03:03,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:03:30,24,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/19/2023 16:04:15,27,Male,Yes,Yes,Yes,No,No,No,Yes,No,No,Nutritious
+8/19/2023 16:05:04,16,Male,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+8/19/2023 16:05:41,19,Male,No,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:06:14,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:06:50,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/19/2023 16:07:20,29,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:07:54,15,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+8/19/2023 16:08:49,29,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/19/2023 16:09:28,17,Male,No,No,No,No,No,Yes,Yes,No,Yes,Both
+8/23/2023 11:21:53,17,Male,No,No,No,Yes,No,No,Yes,No,No,Both
+8/23/2023 11:22:27,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Nutritious
+8/23/2023 11:22:59,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/23/2023 11:23:28,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/23/2023 11:23:56,29,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/23/2023 11:24:31,22,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/23/2023 11:25:21,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/23/2023 11:26:03,29,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/26/2023 21:14:00,19,Male,No,No,No,No,No,No,Yes,No,No,Both
+8/26/2023 21:14:46,18,Female,No,No,No,No,No,No,Yes,No,No,Both
+8/27/2023 9:35:58,15,Female,No,No,No,No,No,No,Yes,No,No,Both
+8/27/2023 9:36:42,16,Female,No,No,No,No,No,No,No,No,No,Both
+8/27/2023 9:37:10,17,Female,No,No,No,No,No,No,Yes,No,No,Nutritious
+8/27/2023 9:37:44,17,Female,No,No,No,No,No,No,Yes,No,No,Both
+8/27/2023 9:38:17,17,Female,No,No,No,No,No,No,Yes,No,No,Both
+8/27/2023 9:38:46,18,Female,No,No,No,No,No,No,Yes,No,No,Both
+8/27/2023 9:39:21,21,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:40:00,18,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:40:57,15,Female,No,No,No,No,Yes,No,Yes,No,No,Both
+8/27/2023 9:41:33,16,Female,No,No,No,Yes,No,No,Yes,No,No,Both
+8/27/2023 9:42:05,18,Female,No,No,No,No,Yes,No,Yes,No,No,Nutritious
+8/27/2023 9:42:36,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/27/2023 9:43:19,22,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:43:47,29,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 9:44:20,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:44:53,28,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:45:21,18,Female,No,No,No,No,No,No,Yes,No,No,Nutritious
+8/27/2023 9:45:49,19,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/27/2023 9:46:31,16,Female,No,No,No,No,No,No,No,No,No,Both
+8/27/2023 9:47:35,18,Female,No,No,No,No,No,No,No,No,\No,Nutritious
+8/27/2023 9:48:08,16,Female,No,No,No,No,No,No,No,No,No,Both
+8/27/2023 9:48:39,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:49:03,27,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 9:49:36,20,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/27/2023 9:50:20,16,Female,No,No,No,No,No,No,No,No,No,Both
+8/27/2023 9:51:04,15,Female,No,Yes,Yes,Yes,Yes,No,No,No,Yes,Both
+8/27/2023 9:51:31,29,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+8/27/2023 9:51:59,23,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/27/2023 9:52:28,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+8/27/2023 9:52:57,26,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 9:53:29,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 9:54:03,27,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+8/27/2023 9:54:53,25,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:55:21,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+8/27/2023 9:55:56,23,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 9:56:21,28,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 9:57:08,24,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 9:57:39,29,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 9:58:06,24,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 9:59:04,16,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/27/2023 10:00:46,18,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 10:01:16,20,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+8/27/2023 10:02:52,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+8/27/2023 10:03:32,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:03:59,29,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:04:36,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:05:08,23,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:05:39,19,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:06:33,16,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:07:01,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:07:31,22,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:07:58,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:08:25,22,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:09:05,24,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:09:41,28,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:10:09,28,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:11:14,26,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+8/27/2023 10:12:46,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:13:30,29,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:14:01,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:14:25,29,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:14:55,26,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:15:24,25,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+8/27/2023 10:15:51,28,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:16:28,26,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:17:11,16,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:17:44,26,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:18:16,25,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:18:42,21,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:19:35,16,Female,No,No,No,No,No,No,No,No,No,Nutritious
+8/27/2023 10:20:14,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+8/27/2023 10:20:51,20,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:21:24,26,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:21:53,20,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+8/27/2023 10:23:21,20,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/4/2023 15:11:42,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 11:44:40,23,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+9/19/2023 11:45:34,24,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:45:52,21,Female,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 11:46:04,29,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:46:32,19,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:46:35,28,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:47:08,20,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:47:10,15,Female,Yes,Yes,No,No,Yes,Yes,Yes,No,No,Both
+9/19/2023 11:47:36,28,Male,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Both
+9/19/2023 11:47:48,30,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:48:08,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:48:27,28,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:48:35,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Both
+9/19/2023 11:49:10,24,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 11:49:18,16,Male,No,Yes,No,No,No,No,Yes,No,No,Nutritious
+9/19/2023 11:49:49,20,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 11:49:58,16,Female,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 11:50:17,28,Male,No,No,No,Yes,No,No,Yes,No,No,Nutritious
+9/19/2023 11:50:29,30,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:50:45,27,Male,No,No,No,No,No,No,No,No,Yes,Nutritious
+9/19/2023 11:51:21,30,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 11:51:29,23,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 11:51:53,27,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:51:59,27,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 11:52:34,15,Female,Yes,Yes,No,No,No,No,Yes,No,No,Dependent on fast food
+9/19/2023 11:53:09,23,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 11:53:40,19,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 11:53:48,29,Male,No,Yes,No,No,No,No,No,No,No,Both
+9/19/2023 11:54:18,15,Female,Yes,No,No,No,No,Yes,Yes,No,No,Both
+9/19/2023 11:54:38,28,Male,No,Yes,No,No,No,No,No,No,No,Both
+9/19/2023 11:54:57,17,Female,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 11:55:20,27,Male,No,No,No,Yes,No,No,No,No,No,Nutritious
+9/19/2023 11:55:27,15,Female,No,No,No,Yes,Yes,No,Yes,No,Yes,Nutritious
+9/19/2023 11:55:53,28,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 11:56:05,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 11:56:49,27,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 11:57:30,24,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 11:57:46,28,Male,No,No,No,Yes,No,No,No,No,No,Both
+9/19/2023 11:58:11,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 11:58:26,19,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 11:59:06,27,Female,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 11:59:23,20,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Both
+9/19/2023 11:59:45,30,Female,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Nutritious
+9/19/2023 11:59:57,18,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:00:21,15,Female,No,Yes,No,No,No,No,Yes,No,No,Both
+9/19/2023 12:00:26,19,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:00:53,19,Female,Yes,Yes,No,No,No,Yes,Yes,No,No,Dependent on fast food
+9/19/2023 12:00:54,28,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:01:24,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:01:30,15,Female,Yes,Yes,No,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:01:54,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:02:04,22,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:02:26,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:02:35,17,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:02:59,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:03:14,27,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:03:30,26,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 12:03:57,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:03:59,23,Male,No,No,No,Yes,No,No,No,No,No,Nutritious
+9/19/2023 12:05:20,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Nutritious
+9/19/2023 12:05:27,25,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:05:58,25,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:06:02,19,Female,Yes,Yes,No,Yes,No,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:06:51,27,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:07:06,15,Female,No,Yes,No,No,No,No,Yes,No,No,Nutritious
+9/19/2023 12:07:15,26,Male,No,No,No,No,No,No,Yes,No,No,Both
+9/19/2023 12:08:01,27,Female,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:08:08,25,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Both
+9/19/2023 12:08:30,27,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:09:00,27,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:09:01,25,Male,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 12:09:40,20,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 12:09:59,21,Female,Yes,No,No,No,Yes,Yes,Yes,No,No,Both
+9/19/2023 12:10:25,26,Male,No,No,No,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:10:38,30,Female,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Both
+9/19/2023 12:10:52,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 12:11:21,19,Male,No,Yes,No,No,No,No,No,No,No,Dependent on fast food
+9/19/2023 12:11:32,22,Female,No,Yes,No,Yes,Yes,No,No,No,Yes,Dependent on fast food
+9/19/2023 12:11:58,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 12:12:28,27,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 12:12:58,28,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:13:25,26,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:14:27,30,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:14:33,29,Female,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+9/19/2023 12:14:56,20,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 12:15:18,23,Female,Yes,No,No,Yes,Yes,Yes,No,No,No,Both
+9/19/2023 12:15:27,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:15:57,25,Female,Yes,Yes,No,No,No,Yes,Yes,No,No,Both
+9/19/2023 12:16:02,28,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:16:36,22,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:16:43,28,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Both
+9/19/2023 12:17:18,20,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:17:53,30,Female,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:18:08,28,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:18:54,15,Female,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 12:20:09,30,Female,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:20:35,28,Male,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:21:14,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:21:58,20,Female,Yes,No,No,Yes,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:22:23,27,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 12:22:51,25,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:23:38,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Both
+9/19/2023 12:24:32,22,Female,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Nutritious
+9/19/2023 12:25:24,15,Female,Yes,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 12:26:07,30,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:27:08,25,Female,Yes,Yes,Yes,No,No,Yes,No,No,Yes,Both
+9/19/2023 12:27:58,28,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:29:20,22,Female,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:30:22,28,Female,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:31:29,21,Female,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:33:16,23,Female,Yes,No,No,Yes,Yes,No,Yes,No,No,Dependent on fast food
+9/19/2023 12:35:24,30,Female,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:40:14,20,Male,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Both
+9/19/2023 12:40:40,28,Male,No,Yes,No,No,No,Yes,No,No,No,Both
+9/19/2023 12:41:08,29,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:41:52,29,Male,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:42:22,27,Male,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 12:43:46,28,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,Both
+9/19/2023 12:45:09,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:45:35,27,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:46:09,28,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Both
+9/19/2023 12:47:01,27,Male,No,No,No,No,No,Yes,No,No,No,Both
+9/19/2023 12:47:38,21,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:48:02,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 12:48:28,27,Male,No,No,No,No,No,No,Yes,No,No,Nutritious
+9/19/2023 12:49:06,18,Female,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 12:49:59,20,Male,No,No,No,No,No,Yes,No,No,No,Nutritious
+9/19/2023 12:52:10,27,Male,No,No,No,No,No,No,No,No,Yes,Both
+9/19/2023 12:53:44,19,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 12:54:14,21,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:55:01,20,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 12:56:52,27,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 12:57:36,23,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:58:45,26,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 12:59:11,29,Male,No,Yes,No,No,Yes,No,No,No,No,Nutritious
+9/19/2023 12:59:38,17,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:00:32,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:02:39,23,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:03:03,27,Female,No,No,No,No,No,No,Yes,No,No,Nutritious
+9/19/2023 13:03:48,26,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:05:00,26,Male,No,No,No,No,No,No,No,No,Yes,Both
+9/19/2023 13:05:34,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:06:38,27,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:09:13,26,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 13:09:43,27,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:11:51,25,Female,No,No,No,No,No,No,No,No,Yes,Both
+9/19/2023 13:12:35,24,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:12:58,24,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:13:41,30,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:14:31,21,Male,Yes,No,No,No,No,No,Yes,Yes,Yes,Both
+9/19/2023 13:14:51,15,Female,No,Yes,No,No,No,Yes,Yes,No,Yes,Nutritious
+9/19/2023 13:15:03,21,Male,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:16:13,25,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:16:50,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:16:51,26,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 13:17:18,20,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:17:23,30,Female,Yes,No,No,Yes,Yes,No,No,No,Yes,Both
+9/19/2023 13:17:44,19,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Both
+9/19/2023 13:18:16,29,Female,Yes,No,No,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:19:05,22,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:19:33,30,Female,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Both
+9/19/2023 13:19:35,27,Male,No,No,No,No,No,Yes,No,No,No,Both
+9/19/2023 13:21:26,27,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 13:23:19,24,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:24:25,26,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:24:44,24,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:25:17,16,Male,No,Yes,No,No,No,No,No,No,No,Both
+9/19/2023 13:25:37,15,Female,No,Yes,No,No,No,No,No,No,No,Dependent on fast food
+9/19/2023 13:25:52,17,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:26:23,24,Male,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Yes,Both
+9/19/2023 13:27:00,26,Male,No,No,No,No,No,No,No,No,Yes,Both
+9/19/2023 13:27:13,15,Female,No,Yes,No,No,No,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 13:28:38,29,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Both
+9/19/2023 13:29:14,20,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:29:41,25,Male,Yes,Yes,No,No,Yes,Yes,No,Yes,Yes,Both
+9/19/2023 13:30:07,25,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Both
+9/19/2023 13:30:11,24,Female,No,Yes,No,No,Yes,No,Yes,No,Yes,Both
+9/19/2023 13:30:42,26,Male,No,No,No,No,No,Yes,No,No,No,Dependent on fast food
+9/19/2023 13:31:10,19,Female,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:32:22,30,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 13:32:41,25,Female,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:32:50,21,Male,No,No,No,No,No,No,No,No,Yes,Both
+9/19/2023 13:33:11,26,Male,No,No,No,No,No,No,No,No,No,Dependent on fast food
+9/19/2023 13:33:36,29,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:33:46,23,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:34:04,24,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:34:34,18,Male,No,No,No,No,No,No,Yes,No,No,Dependent on fast food
+9/19/2023 13:34:41,23,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:35:06,20,Male,Yes,Yes,No,Yes,No,Yes,Yes,Yes,No,Both
+9/19/2023 13:35:43,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 13:37:07,27,Female,Yes,No,No,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 13:37:08,25,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:38:16,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 13:38:29,24,Female,No,No,No,Yes,Yes,No,No,Yes,Yes,Both
+9/19/2023 13:38:37,27,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:39:08,29,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:39:13,26,Female,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 13:39:37,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Dependent on fast food
+9/19/2023 13:39:57,25,Female,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Both
+9/19/2023 13:40:13,16,Female,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Both
+9/19/2023 13:40:48,30,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:41:04,23,Male,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 13:41:37,218,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:41:57,15,Female,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 13:41:59,26,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:42:28,29,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:42:34,24,Female,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Yes,Both
+9/19/2023 13:42:50,26,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:43:10,20,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:43:38,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Both
+9/19/2023 13:43:42,17,Male,No,Yes,No,No,No,Yes,No,No,No,Both
+9/19/2023 13:44:18,26,Male,Yes,Yes,Yes,No,No,No,No,No,No,Both
+9/19/2023 13:44:42,27,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Both
+9/19/2023 13:44:42,27,Female,Yes,No,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:45:03,23,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 13:45:31,21,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:45:47,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 13:46:06,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:46:35,27,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:46:41,20,Male,No,Yes,No,No,No,No,No,No,Yes,Both
+9/19/2023 13:47:11,27,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:47:36,24,Female,No,Yes,No,No,No,No,No,No,No,Both
+9/19/2023 13:48:14,25,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Both
+9/19/2023 13:48:14,29,Female,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Both
+9/19/2023 13:48:42,29,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:49:11,21,Female,No,Yes,No,Yes,No,No,No,No,No,Nutritious
+9/19/2023 13:49:24,24,Female,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 13:49:46,30,Female,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 13:50:04,18,Female,No,Yes,No,Yes,Yes,No,Yes,No,Yes,Nutritious
+9/19/2023 13:50:18,26,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:50:46,21,Male,Yes,Yes,No,No,Yes,Yes,No,No,Yes,Both
+9/19/2023 13:50:54,29,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:51:24,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 13:52:29,24,Female,No,Yes,Yes,No,No,No,No,No,No,Both
+9/19/2023 13:52:34,27,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:53:03,27,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 13:54:05,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:54:07,22,Female,Yes,Yes,No,Yes,Yes,No,No,Yes,Yes,Both
+9/19/2023 13:55:29,29,Female,Yes,Yes,No,Yes,Yes,No,Yes,Yes,No,Both
+9/19/2023 13:56:01,21,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:56:40,21,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 13:58:11,30,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 13:58:11,22,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 14:00:08,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,No,No,Both
+9/19/2023 14:00:41,26,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 14:00:56,26,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 14:01:05,26,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 14:01:33,20,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 14:01:51,29,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 14:02:38,25,Male,Yes,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 19:44:48,19,Female,Yes,No,No,Yes,No,No,Yes,No,No,Both
+9/19/2023 19:45:23,16,Female,No,Yes,No,No,No,No,Yes,No,No,Nutritious
+9/19/2023 19:46:03,26,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 19:46:51,27,Female,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 19:47:36,15,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 19:48:34,30,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 19:49:24,20,Male,No,No,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 19:50:03,15,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 19:50:41,28,Male,Yes,Yes,No,No,No,Yes,Yes,No,No,Both
+9/19/2023 19:51:22,30,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 19:51:58,25,Male,No,Yes,No,Yes,Yes,No,No,No,Yes,Both
+9/19/2023 19:53:00,22,Male,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 19:53:44,27,Male,Yes,Yes,No,No,No,No,Yes,No,Yes,Both
+9/19/2023 19:54:21,15,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 19:54:56,18,Male,No,No,No,Yes,Yes,No,Yes,No,No,Dependent on fast food
+9/19/2023 19:56:13,30,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 19:57:08,20,Female,No,Yes,No,Yes,Yes,Yes,No,No,No,Both
+9/19/2023 19:57:50,30,Male,Yes,Yes,No,No,No,No,No,No,Yes,Both
+9/19/2023 19:58:35,22,Male,No,No,No,No,No,No,Yes,No,No,Both
+9/19/2023 19:59:22,27,Male,Yes,No,No,No,No,No,No,No,Yes,Both
+9/19/2023 20:00:16,15,Male,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:01:02,16,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 20:01:58,20,Male,No,Yes,No,Yes,No,No,Yes,No,No,Both
+9/19/2023 20:03:07,24,Male,Yes,No,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:03:42,15,Male,Yes,Yes,No,No,Yes,No,No,No,No,Nutritious
+9/19/2023 20:04:15,18,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:04:54,25,Male,Yes,No,No,Yes,No,No,Yes,No,Yes,Both
+9/19/2023 20:05:52,24,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 20:06:23,29,Male,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Both
+9/19/2023 20:07:13,15,Female,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:08:09,25,Male,Yes,No,No,No,No,No,Yes,No,No,Dependent on fast food
+9/19/2023 20:09:10,18,Female,No,Yes,No,Yes,No,No,No,No,No,Both
+9/19/2023 20:10:08,15,Male,No,Yes,Yes,Yes,No,Yes,No,Yes,No,Nutritious
+9/19/2023 20:10:56,28,Male,Yes,Yes,No,No,No,No,Yes,No,Yes,Both
+9/19/2023 20:11:50,22,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 20:12:28,15,Male,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:13:02,18,Female,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:13:35,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 20:14:13,19,Female,Yes,Yes,No,Yes,No,No,Yes,No,No,Nutritious
+9/19/2023 20:15:04,16,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:15:44,24,Female,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:16:38,26,Male,Yes,No,No,Yes,No,No,Yes,No,Yes,Both
+9/19/2023 20:17:32,21,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,No,Dependent on fast food
+9/19/2023 20:18:17,27,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:19:10,21,Male,No,Yes,No,Yes,Yes,Yes,No,No,No,Dependent on fast food
+9/19/2023 20:19:54,30,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 20:20:29,28,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:21:26,30,Female,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:22:08,25,Female,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 20:22:53,29,Male,Yes,No,No,No,No,Yes,Yes,No,No,Both
+9/19/2023 20:23:43,27,Male,Yes,Yes,No,No,No,Yes,Yes,No,No,Both
+9/19/2023 20:24:47,19,Female,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:26:31,24,Male,Yes,No,No,Yes,Yes,No,No,No,Yes,Nutritious
+9/19/2023 20:27:33,21,Male,No,Yes,No,Yes,Yes,Yes,No,No,Yes,Nutritious
+9/19/2023 20:28:14,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 20:29:09,28,Male,No,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Nutritious
+9/19/2023 20:29:59,20,Male,No,Yes,No,No,No,No,No,No,Yes,Nutritious
+9/19/2023 20:30:47,19,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:32:22,28,Male,Yes,No,No,No,No,No,Yes,No,Yes,Both
+9/19/2023 20:33:09,29,Male,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,Both
+9/19/2023 20:33:51,26,Male,No,Yes,No,Yes,Yes,Yes,No,No,No,Both
+9/19/2023 20:34:21,26,Male,Yes,No,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:35:15,29,Male,Yes,No,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:35:54,17,Male,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:36:30,28,Female,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:37:12,26,Male,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Dependent on fast food
+9/19/2023 20:42:17,25,Male,Yes,Yes,Yes,No,Yes,No,Yes,No,Yes,Dependent on fast food
+9/19/2023 20:42:41,21,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Dependent on fast food
+9/19/2023 20:43:16,30,Male,Yes,Yes,No,Yes,No,Yes,No,Yes,No,Nutritious
+9/19/2023 20:43:43,26,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:44:21,19,Male,No,Yes,No,No,Yes,No,No,No,No,Nutritious
+9/19/2023 20:45:23,17,Male,No,Yes,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:45:56,19,Female,No,No,No,Yes,Yes,Yes,Yes,No,No,Both
+9/19/2023 20:46:09,21,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:46:39,30,Female,Yes,Yes,No,No,No,Yes,Yes,No,No,Both
+9/19/2023 20:46:47,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 20:47:24,22,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 20:47:24,25,Female,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 20:48:20,28,Female,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:48:26,26,Female,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:49:04,23,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 20:49:10,25,Female,Yes,No,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 20:49:32,29,Male,Yes,Yes,No,Yes,Yes,No,No,No,No,Nutritious
+9/19/2023 20:50:11,21,Female,No,No,No,Yes,Yes,Yes,No,No,No,Nutritious
+9/19/2023 20:50:15,21,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:50:50,23,Male,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 20:50:58,27,Female,Yes,Yes,Yes,No,No,No,Yes,No,Yes,Both
+9/19/2023 20:51:25,19,Male,No,Yes,No,No,No,No,No,No,No,Both
+9/19/2023 20:51:56,23,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Both
+9/19/2023 20:52:13,21,Male,No,Yes,No,No,No,No,No,No,No,Both
+9/19/2023 20:52:40,19,Female,No,Yes,No,No,No,No,No,No,Yes,Both
+9/19/2023 20:53:10,26,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 20:53:28,17,Female,No,No,No,No,No,No,No,No,Yes,Nutritious
+9/19/2023 20:54:41,28,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 20:54:48,29,Female,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Both
+9/19/2023 20:55:30,17,Male,No,No,No,Yes,Yes,No,Yes,No,No,Both
+9/19/2023 20:55:48,20,Female,No,No,Yes,Yes,No,No,No,Yes,No,Nutritious
+9/19/2023 20:56:00,25,Male,Yes,Yes,No,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 20:56:28,17,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 20:56:30,23,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 20:57:14,26,Male,No,No,No,No,No,No,Yes,No,Yes,Both
+9/19/2023 20:57:37,26,Female,Yes,No,No,Yes,Yes,No,No,No,Yes,Both
+9/19/2023 20:57:43,25,Male,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 20:58:12,26,Male,No,No,No,Yes,Yes,Yes,No,Yes,No,Both
+9/19/2023 20:58:22,23,Female,No,No,Yes,No,No,No,Yes,No,Yes,Nutritious
+9/19/2023 20:59:07,20,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 20:59:33,27,Male,No,No,No,No,No,No,No,Yes,No,Both
+9/19/2023 21:00:43,26,Male,No,No,No,No,No,Yes,No,No,No,Both
+9/19/2023 21:01:18,21,Female,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 21:01:46,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:02:26,26,Male,No,No,No,No,Yes,No,No,Yes,No,Both
+9/19/2023 21:02:45,15,Female,No,Yes,No,No,No,No,No,No,Yes,Nutritious
+9/19/2023 21:02:51,26,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 21:03:41,26,Male,Yes,Yes,Yes,No,No,No,No,No,No,Both
+9/19/2023 21:03:47,23,Female,Yes,No,No,Yes,Yes,Yes,Yes,No,No,Both
+9/19/2023 21:04:10,25,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 21:04:36,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Both
+9/19/2023 21:04:49,21,Female,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 21:05:06,25,Female,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:05:37,27,Male,No,No,No,No,No,No,No,No,No,Both
+9/19/2023 21:06:04,25,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:06:24,24,Female,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 21:06:44,27,Female,No,Yes,No,No,Yes,No,Yes,No,No,Both
+9/19/2023 21:07:19,30,Female,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:07:22,20,Female,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Both
+9/19/2023 21:07:51,25,Male,Yes,Yes,No,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 21:08:09,27,Female,Yes,Yes,No,Yes,Yes,Yes,No,Yes,No,Both
+9/19/2023 21:08:22,26,Male,No,Yes,Yes,No,No,No,No,No,No,Both
+9/19/2023 21:08:59,29,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 21:09:11,19,Female,No,Yes,No,No,No,Yes,Yes,No,No,Nutritious
+9/19/2023 21:09:35,28,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 21:09:58,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+9/19/2023 21:10:19,19,Female,No,Yes,No,No,No,Yes,Yes,No,Yes,Both
+9/19/2023 21:10:40,26,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:11:10,18,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Nutritious
+9/19/2023 21:11:15,26,Male,Yes,No,Yes,No,No,Yes,No,No,No,Nutritious
+9/19/2023 21:11:48,27,Male,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Both
+9/19/2023 21:11:59,22,Female,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Nutritious
+9/19/2023 21:12:18,15,Male,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,Both
+9/19/2023 21:12:42,18,Female,No,Yes,No,No,No,No,Yes,No,Yes,Nutritious
+9/19/2023 21:12:52,26,Male,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:13:24,20,Female,Yes,No,No,No,No,No,Yes,No,No,Both
+9/19/2023 21:13:25,20,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,No,No,Both
+9/19/2023 21:13:54,15,Female,Yes,Yes,No,No,Yes,No,Yes,No,No,Nutritious
+9/19/2023 21:13:56,25,Male,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Both
+9/19/2023 21:14:28,23,Male,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Nutritious
+9/19/2023 21:14:50,29,Female,Yes,No,Yes,No,No,No,Yes,Yes,Yes,Both
+9/19/2023 21:14:56,26,Male,No,No,No,No,No,No,No,No,No,Nutritious
+9/19/2023 21:15:27,22,Female,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,Dependent on fast food
+9/19/2023 21:15:40,26,Male,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Nutritious
+9/19/2023 21:16:04,26,Male,Yes,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Both
+1/2/2024 21:22:37,30,Male,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Both
+1/2/2024 21:23:47,22,Female,Yes,Yes,No,Yes,Yes,No,Yes,No,No,Dependent on fast food
+1/2/2024 21:24:25,20,Female,No,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Both
+1/2/2024 21:25:20,19,Male,No,No,No,Yes,Yes,No,Yes,No,Yes,Both
+1/2/2024 21:26:23,23,Female,Yes,No,No,Yes,Yes,No,Yes,No,No,Both
+1/2/2024 21:27:18,18,Female,No,Yes,No,No,No,No,Yes,No,No,Both
+1/2/2024 21:28:10,22,Female,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Dependent on fast food
+1/2/2024 21:28:54,18,Female,No,No,No,No,No,No,No,No,No,Nutritious
+1/2/2024 21:29:34,20,Male,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Both
+1/2/2024 21:30:25,28,Female,Yes,Yes,No,Yes,Yes,Yes,No,No,Yes,Both
+1/2/2024 21:31:07,27,Male,Yes,No,No,Yes,Yes,Yes,No,No,Yes,Both
+1/2/2024 21:31:57,16,Male,No,No,No,No,No,No,Yes,No,No,Both
+1/2/2024 21:32:36,30,Male,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Both
+1/2/2024 21:37:18,30,Male,Yes,Yes,No,No,No,Yes,Yes,No,Yes,Both
